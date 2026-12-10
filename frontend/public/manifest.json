@@ -1,0 +1,17 @@
+{
+  "name": "AnvayaSethu — Godavari Pushkaralu 2027 Pilgrim Assistant",
+  "short_name": "AnvayaSethu",
+  "description": "Elder-friendly, offline-first multilingual voice assistant for Godavari Pushkaralu 2027 pilgrims.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0F4C5C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

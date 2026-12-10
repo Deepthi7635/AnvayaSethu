@@ -1,0 +1,34 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node & frontend build outputs
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+*.tsbuildinfo
+
+# Local databases & runtime audio files
+*.db
+*.sqlite
+*.sqlite3
+backend/instance/*.db
+backend/instance/audio_uploads/
+backend/instance/audio_outputs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
